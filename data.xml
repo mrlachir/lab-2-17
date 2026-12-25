@@ -1,0 +1,17 @@
+<employees>
+  <employee>
+    <id>1</id>
+    <name>Ada</name>
+    <salary>12000</salary>
+  </employee>
+  <employee>
+    <id>2</id>
+    <name>Karim</name>
+    <salary>9500</salary>
+  </employee>
+  <employee>
+    <id>3</id>
+    <name>Salma</name>
+    <salary>11000</salary>
+  </employee>
+</employees>
